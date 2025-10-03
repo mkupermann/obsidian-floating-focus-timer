@@ -1,0 +1,9 @@
+{
+  "id": "floating-focus-timer",
+  "name": "Floating Focus Timer",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "A beautiful, draggable floating Pomodoro timer with visual countdown, notifications, and session tracking",
+  "author": "Michael Kupermann",
+  "isDesktopOnly": false
+}
